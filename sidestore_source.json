@@ -1,0 +1,43 @@
+{
+  "name": "JEE Study Beta",
+  "identifier": "com.deepesh.jee.beta",
+  "subtitle": "Offline-first JEE Study & Weekly Signed OTA",
+  "description": "Automated SideStore feed for JEE Study beta builds.",
+  "iconURL": "https://raw.githubusercontent.com/deepesh2010/jee-beta-ota/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/deepesh2010/jee-beta-ota/main/sidestore_source.json",
+  "tintColor": "1F6FEB",
+  "featuredApps": [
+    "com.deepesh.jee.jeeLayerAShell"
+  ],
+  "apps": [
+    {
+      "name": "JEE Study",
+      "bundleIdentifier": "com.deepesh.jee.jeeLayerAShell",
+      "developerName": "Deepesh U",
+      "subtitle": "Offline-first JEE Study & Psychometric Shell",
+      "localizedDescription": "JEE Study native Flutter shell with automatic weekly Ed25519-signed KB & weights OTA updates.",
+      "iconURL": "https://raw.githubusercontent.com/deepesh2010/jee-beta-ota/main/icon.png",
+      "tintColor": "1F6FEB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.8.0",
+          "buildVersion": "14",
+          "date": "2026-12-18T15:28:22Z",
+          "localizedDescription": "Automated CI build 14 from v5-rewrite.",
+          "downloadURL": "https://github.com/deepesh2010/jee-beta-ota/releases/download/shell-v5.8.0-14/jee_layer_a_unsigned.ipa",
+          "size": 7485158,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture documents and equations for on-device OCR",
+          "NSLocalNetworkUsageDescription": "Connect to the deepeshutuf JEE factory gateway"
+        }
+      }
+    }
+  ],
+  "news": []
+}
