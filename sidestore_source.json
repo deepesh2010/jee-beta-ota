@@ -22,10 +22,10 @@
       "versions": [
         {
           "version": "5.8.0",
-          "buildVersion": "17",
-          "date": "2026-12-22T08:23:27Z",
-          "localizedDescription": "Automated CI build 17 from v5-rewrite.",
-          "downloadURL": "https://github.com/deepesh2010/jee-beta-ota/releases/download/shell-v5.8.0-17/jee_layer_a_unsigned.ipa",
+          "buildVersion": "18",
+          "date": "2026-12-22T08:32:25Z",
+          "localizedDescription": "Automated CI build 18 from v5-rewrite.",
+          "downloadURL": "https://github.com/deepesh2010/jee-beta-ota/releases/download/shell-v5.8.0-18/jee_layer_a_unsigned.ipa",
           "size": 7485159,
           "minOSVersion": "17.0"
         }
